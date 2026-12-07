@@ -11,9 +11,9 @@
         "forceConsistentCasingInFileNames": true
     },
     "include": [
-        "./**/*.ts"
-    ],
-    "exclude": [
-        "node_modules"
-    ]
+  "server/**/*.ts"
+],
+"exclude": [
+  "node_modules"
+]
 }
